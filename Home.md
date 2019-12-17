@@ -15,7 +15,7 @@ Idea Proposal
 
 Calendar
 
-Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories) : [team ama](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit#gid=0)
+[Product Backlog Google Sheet (cahier des charges ecrit avec des user stories) : team ama](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit#gid=0)
 
 Architecture & Design
 
