@@ -9,7 +9,7 @@ Team
 App description
 
 Idea Proposal
-# Suivre l'education scolaire de ses enfants
+## Suivre l'education scolaire de ses enfants
 
 (including the testing of the idea, the persona etc.)
 
