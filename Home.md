@@ -11,7 +11,7 @@ Team
 l'environnement scolaire constitue la seconde famille de l'enfant. Son éducation est donc assurée par son instituteur ainsi qu'a ses parents. Alors la réussite scolaire de l'enfant exige la synchronisation régulière des deux entités éducatrices.  Hélas l'interaction entre le tuteur(parent) et l'instituteur est devenue inexistante pour plusieurs raisons. Cette négligence peut impacter sur la réussite scolaire de l’élève.
 
 Notre Apps est un point de contact entre les deux responsables (tuteur et instituteur) de l'enfant dans le milieu scolaire: 
-L’instituteur aura une vue de l'ensemble de ses élèves. Il peut informer a chaque parent sur l'attitude de son enfant, le tenir au courant sur les exercices a préparer les convocations à répondre de ses qualités et défauts 
+L’instituteur aura une vue de l'ensemble de ses élèves. Il peut informer a chaque parent sur l'attitude de son enfant, le tenir au courant sur les exercices a préparer les convocations à répondre de ses qualités et défauts. 
 
 le tuteur sera informé sur l’évolution de son enfant. il pourra veiller sur son apprentissage maison et savoir de quoi l'enfant doit s’améliorer et d’être informé sur les activités et programmes sans intermédiaire.
 
