@@ -16,7 +16,8 @@ L’instituteur aura une vue de l'ensemble de ses élèves. Il peut informer a c
 le tuteur sera informé sur l’évolution de son enfant. il pourra veiller sur son apprentissage maison et savoir de quoi l'enfant doit s’améliorer et d’être informé sur les activités et programmes sans intermédiaire.
 
 
-Idea Proposal ## Suivre l'education scolaire de ses enfants
+Idea Proposal 
+## Suivre l'education scolaire de ses enfants
 
 (including the testing of the idea, the persona etc.)
 
