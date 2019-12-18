@@ -18,7 +18,8 @@ le tuteur sera informé sur l’évolution de son enfant. il pourra veiller sur 
 
 Idea Proposal 
 
-## Suivre l'education scolaire de ses enfants
+## Suivre l'education scolaire de ses enfants ## : [Idea Proposal (including the testing of the idea, the persona etc.)](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit#)
+
 
 (including the testing of the idea, the persona etc.)
 
