@@ -2,7 +2,8 @@ Welcome to the team-ama wiki!
 
 
 
-App name
+App name:"Suivie Elève"
+
 
 Team
 
