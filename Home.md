@@ -34,6 +34,7 @@ Premiere connexion:
   *   	L’enseignant renseigne le mail et le mot de passe qui lui ont été fournis
   *    	Il renseigne les informations supplémentaires pour l’activation de son compte 
   *     L’enseignant est redirigé vers son espace de travail personnel   
+![](![1](https://user-images.githubusercontent.com/58257368/72204890-a65a2e00-3474-11ea-80b2-876609493961.jpg))
       
         
 
