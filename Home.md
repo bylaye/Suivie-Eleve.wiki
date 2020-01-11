@@ -29,12 +29,15 @@ Calendar
 [Product Backlog Google Sheet (cahier des charges ecrit avec des user stories) : team ama](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit#gid=0)
 
 Architecture & Design
-Premiere connexion:
+
+ Premiere connexion:
   * 	Choisir enseignant
   *   	L’enseignant renseigne le mail et le mot de passe qui lui ont été fournis
   *    	Il renseigne les informations supplémentaires pour l’activation de son compte 
   *     L’enseignant est redirigé vers son espace de travail personnel   
 ![1](https://user-images.githubusercontent.com/58257368/72204956-66477b00-3475-11ea-86ce-c6c07acc77c8.jpg)
+
+ *     Sur chaque clique de l’un des boutons (Rappel, Activité à faire, Evènement Scolaire et Constat) suivants un autre espace de travail est ouvert pour y définir ces objectifs :
       
         
 
