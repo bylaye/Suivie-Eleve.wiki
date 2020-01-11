@@ -39,6 +39,7 @@ Architecture & Design
 
  *     Sur chaque clique de l’un des boutons (Rappel, Activité à faire, Evènement Scolaire et Constat) suivants un autre espace de travail est ouvert pour y définir ces objectifs :
 
+
       
         
 
