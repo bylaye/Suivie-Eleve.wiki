@@ -29,6 +29,12 @@ Calendar
 [Product Backlog Google Sheet (cahier des charges ecrit avec des user stories) : team ama](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit#gid=0)
 
 Architecture & Design
+Premiere connexion:
+  * 	Choisir enseignant
+  *   	L’enseignant renseigne le mail et le mot de passe qui lui a été fourni
+  *    	Il renseigne les informations supplémentaires pour l’activation de son compte 
+  *     
+
 
 Content
 
