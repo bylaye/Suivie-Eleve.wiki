@@ -33,11 +33,11 @@ Premiere connexion:
   * 	Choisir enseignant
   *   	L’enseignant renseigne le mail et le mot de passe qui lui ont été fournis
   *    	Il renseigne les informations supplémentaires pour l’activation de son compte 
-  *    L’enseignant est redirigé vers son espace de travail personnel   
+  *     L’enseignant est redirigé vers son espace de travail personnel   
       
+        
 
-
-Content![](C:\Users\HP\Downloads\1)
+Content
 
 Sprint 1
 
