@@ -37,9 +37,9 @@ Notre Application est un point de contact entre les deux responsables (tuteur et
 
 ***
 
-Architecture & Design
+### **Architecture & Design**
 
- Premiere connexion:
+ **Première connexion:**
   * 	Choisir enseignant
   *   	L’enseignant renseigne le mail et le mot de passe qui lui ont été fournis
   *    	Il renseigne les informations supplémentaires pour l’activation de son compte 
