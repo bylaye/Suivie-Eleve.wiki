@@ -1,8 +1,6 @@
 ### **Welcome to the team-ama wiki!**
 
-
 ***
-
 
 ### App name:
   ## **Suivi-Elève**
@@ -13,26 +11,31 @@
 
 ***
 
-
 ### **App description**
 
 L’environnement scolaire constitue la seconde famille de l'enfant. En effet son éducation doit être assurer par son instituteur ainsi que par ses parents parce que la réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices.  Hélas l'interaction entre eux est devenue presque inexistante conduisant ainsi pour la plupart de ces enfants à leur échec scolaire.
 Notre Application est un point de contact entre les deux responsables (tuteur et instituteur) de l’éducation de l'enfant dans le milieu scolaire : 
-•	L’instituteur aura une vue de l'ensemble de ses élèves et ainsi pourra informer chaque parent sur le comportement de son enfant, ses exercices à préparer, ses éventuelles convocations, etc…
-•	Le tuteur sera informé sur l’évolution de son enfant et ainsi pourra veiller sur son apprentissage, à la maison ou à l’école, pour ainsi assurer son avenir.
+ •	L’instituteur aura une vue de l'ensemble de ses élèves et ainsi pourra informer chaque parent sur le comportement de son enfant, ses exercices à préparer, ses éventuelles convocations, etc…
+ •	Le tuteur sera informé sur l’évolution de son enfant et ainsi pourra veiller sur son apprentissage, à la maison ou à l’école, pour ainsi assurer son avenir.
 
 
+***
 
-Idea Proposal 
+### **Idea Proposal** 
 
-## Suivre l'education scolaire de ses enfants ## : [Idea Proposal (including the testing of the idea, the persona etc.)](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit#)
+* **[Suivi-Elève idea proposal](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit?usp=sharing)**
+
+***
+
+### **Product Backlog**
+* **[Suivi-Elève Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?usp=sharing)**
 
 
-(including the testing of the idea, the persona etc.)
+***
 
-Calendar
+### **Calendar**
 
-[Product Backlog Google Sheet (cahier des charges ecrit avec des user stories) : team ama](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit#gid=0)
+***
 
 Architecture & Design
 
