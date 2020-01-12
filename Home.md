@@ -1,8 +1,9 @@
-Welcome to the team-ama wiki!
+**Welcome to the team-ama wiki!**
 
 
 
-App name:"## Suivi-Elève"
+App name:
+  **Suivi-Elève**
 
 
 Team
