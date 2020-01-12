@@ -8,6 +8,9 @@
 ***
 
 ### **Team**
+1. `|  Aïssatou Faye    | aissatou.faye2@uadb.edu.sn   |`
+2. `|   Magatte Fall    |    maguette357@gmail.com     |`
+1. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
 ***
 
