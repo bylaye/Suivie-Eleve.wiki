@@ -1,4 +1,4 @@
-**Welcome to the team-ama wiki!**
+### **Welcome to the team-ama wiki!**
 
 
 
