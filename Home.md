@@ -11,8 +11,10 @@
 
 ### **Team**
 
+***
 
-**App description**
+
+### **App description**
 
 L’environnement scolaire constitue la seconde famille de l'enfant. En effet son éducation doit être assurer par son instituteur ainsi que par ses parents parce que la réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices.  Hélas l'interaction entre eux est devenue presque inexistante conduisant ainsi pour la plupart de ces enfants à leur échec scolaire.
 Notre Application est un point de contact entre les deux responsables (tuteur et instituteur) de l’éducation de l'enfant dans le milieu scolaire : 
