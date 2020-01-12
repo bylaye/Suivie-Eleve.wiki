@@ -1,12 +1,15 @@
 ### **Welcome to the team-ama wiki!**
 
 
+***
+
 
 ### App name:
   ## **Suivi-Elève**
 
+***
 
-Team
+### **Team**
 
 
 **App description**
@@ -73,4 +76,3 @@ Final presentation
 Poster
 
 Tools
-
