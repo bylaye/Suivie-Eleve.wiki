@@ -2,9 +2,8 @@
 
 
 
-App name:
-
-  **Suivi-Elève**
+### App name:
+  ## **Suivi-Elève**
 
 
 Team
