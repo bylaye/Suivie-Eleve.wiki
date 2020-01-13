@@ -3,7 +3,7 @@
 ***
 
 ### App name:
-  ## **Suivi-Elève**
+  ## **Suivi-Élève**
 
 ***
 
@@ -15,10 +15,12 @@
 ***
 
 ### **App description**
+**Suivi-Élève** est une application novatrice visant à accroître et à faciliter l'implication des parents dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire
+En effet L’environnement scolaire constitue la seconde famille de l'enfant, donc son éducation doit être assurer aussi bien par son instituteur que ses parents car la réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices.  Hélas l'interaction entre eux est devenue presque inexistante conduisant ainsi pour la plupart de ces enfants à leur échec scolaire.
+Ainsi notre Application est un point de contact entre les deux responsables (tuteur et instituteur) de l’éducation de l'enfant :
 
-L’environnement scolaire constitue la seconde famille de l'enfant. En effet son éducation doit être assurer par son instituteur ainsi que par ses parents parce que la réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices.  Hélas l'interaction entre eux est devenue presque inexistante conduisant ainsi pour la plupart de ces enfants à leur échec scolaire.
-Notre Application est un point de contact entre les deux responsables (tuteur et instituteur) de l’éducation de l'enfant dans le milieu scolaire : 
- •	L’instituteur aura une vue de l'ensemble de ses élèves et ainsi pourra informer chaque parent sur le comportement de son enfant, ses exercices à préparer, ses éventuelles convocations, etc…
+ •	L’instituteur aura une vue de l'ensemble de ses élèves et ainsi pourra informer chaque parent sur le comportement de son enfant,ses absences, ses exercices à préparer, ses éventuelles convocations, etc…
+
  •	Le tuteur sera informé sur l’évolution de son enfant et ainsi pourra veiller sur son apprentissage, à la maison ou à l’école, pour ainsi assurer son avenir.
 
 
