@@ -24,8 +24,7 @@
 *     Sur chaque clique sur les images en bas de l’écran une nouvelle fenêtre s’ouvre et affiche le contenu de ce dernier (constat, évènement scolaire, Discussion).
 
 ![6](https://user-images.githubusercontent.com/58257368/72237717-5e9de880-35d3-11ea-8d01-7784d243a52e.jpg)
-
-
+***
 ### **Architecture** 
 
 * **[Suivi-Elève Architecture](https://docs.google.com/document/d/1YKkmpixbvZ4zgOrssyvvVDm2kZnAip_jE-x0PCHo4iw/edit?usp=sharing)**
