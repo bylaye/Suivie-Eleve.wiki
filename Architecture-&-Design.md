@@ -23,7 +23,7 @@
 *      Une fois le compte activé il est directement redirigé sur son tableau de bord qui contient en premier les activités à faire par l’élevé qui sera mise à jour à chaque nouvelle connexion
 *     Sur chaque clique sur les images en bas de l’écran une nouvelle fenêtre s’ouvre et affiche le contenu de ce dernier (constat, évènement scolaire, Discussion).
 
-![6](https://user-images.githubusercontent.com/58257368/72237717-5e9de880-35d3-11ea-8d01-7784d243a52e.jpg)
+![6](https://user-images.githubusercontent.com/58257368/72239326-922f4180-35d8-11ea-8aa8-3462b6153fb3.jpg)
 ***
 ### **Architecture** 
 
