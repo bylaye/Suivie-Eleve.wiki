@@ -11,6 +11,19 @@
 
 ***
 
+**Connexion Parent:**
+
+*       Le parent renseigne son nom d’utilisateur et le mot de passe qui lui ont été fournis pour accéder à la page suivante
+*      Il renseigne les informations supplémentaires pour l’activation de son compte      
+
+
+
+![5](https://user-images.githubusercontent.com/58257368/72237709-5645ad80-35d3-11ea-8f28-8a2aa57c4943.jpg)
+
+*      Une fois le compte activé il est directement redirigé sur son tableau de bord qui contient en premier les activités à faire par l’élevé qui sera mise à jour à chaque nouvelle connexion
+*     Sur chaque clique sur les images en bas de l’écran une nouvelle fenêtre s’ouvre et affiche le contenu de ce dernier (constat, évènement scolaire, Discussion).
+
+![6](https://user-images.githubusercontent.com/58257368/72237717-5e9de880-35d3-11ea-8d01-7784d243a52e.jpg)
 
 
 ### **Architecture** 
