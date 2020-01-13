@@ -12,6 +12,8 @@
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 1. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
+![https://bambeymobile2019.slack.com/files/UQT3N3RD1/FSNLT65UN/story_1578943420141.jpg](our Team)
+
 ***
 
 ### **App description**
