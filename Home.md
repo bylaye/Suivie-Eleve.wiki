@@ -12,7 +12,7 @@
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 1. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
-![Our team](https://bambeymobile2019.slack.com/files/UQT3N3RD1/FSNLT65UN/story_1578943420141.jpg)
+![Our team](https://lh3.googleusercontent.com/CFFnD8NlaNbmRKFUJqEXrn78hhvanrYsG3omkrXwG_pny_m5NMdORSxCTa5VXhAejjH-0s_3wkfr4jI6X48YEg0UbiVjvNyib2zJ5sUOejG6NAVnYnzthswIoeiTlQIfXGmQ-VsdgxmZCZCQe2LtgclOFVTvbFY298GIPQA2xwU6RJ64SAb_uGKEZCP3kXKzhR0t_X5YeW_pNBk0AhzVZwnvm4OgtimzYdem7_Ue3EzBpcC3KNfRqDV0ZmW_bQqkbAUgw7PIk5-M6tAaWsgFK990vWQdfgC6fVteTvN6Wmmffm-pO9pPFDMrZKQVKfqn7bI7K7NlitwT5tJCojAKLs7pDTcO63E8XMSy55rDv2nOoUmUJpPxTIpHd1Yu_WWvBr29TxVkW2AjQOTJR8mi8diYdCIGSeKiXhD2CH2XYDy7AfMXO1Gka6fHBQqbBofmy4Kp32EZ8UGHpKg0K8GkF_RGie2l9VBW5Bq2OauaAOQJv45cYlgAvaA02dLPEDN-_smU-T9lOPPTj29oBPzjYvF1IS4EHkxlgNR8zEBMCxN-QmwvrXEO9MYdEljSnMxkfDO3xjQB8-mCJ_vKhOZ7GHvC7vGRmoM0vCp3r0Gdxlwrgd5-FCCLJANdsH9OHE8D9yn6JN6lynxPLOcxecApEG5IEVHU5kVo-7KKnMpoGQc527hVzCwf_A=w465-h826-no)
 
 ***
 
