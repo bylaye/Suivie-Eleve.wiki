@@ -1,6 +1,6 @@
 **Connexion Enseignant:**
 
-* [Interface utilisateur enseignant](https://zjb5rv.axshare.com/#id=epgk2x&p=interface_utiilisateur_enseignants&g=1)
+* [Interface utilisateur enseignants](https://zjb5rv.axshare.com/#id=epgk2x&p=interface_utiilisateur_enseignants&g=1)
 ***
 
 **Connexion Parent:**
