@@ -1,10 +1,11 @@
-**Connexion Enseignan:**
-[Interface utilisateur enseignant](https://zjb5rv.axshare.com/#id=epgk2x&p=interface_utiilisateur_enseignants&g=1)
+**Connexion Enseignant:**
+
+* [Interface utilisateur enseignant](https://zjb5rv.axshare.com/#id=epgk2x&p=interface_utiilisateur_enseignants&g=1)
 ***
 
 **Connexion Parent:**
 
-[Interface utilisateur parents](https://zjb5rv.axshare.com)
+* [Interface utilisateur parents](https://zjb5rv.axshare.com)
 
 ***
 ### **Architecture** 
