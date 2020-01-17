@@ -10,9 +10,9 @@
 ### **Team**
 1. `|  Aïssatou Faye    | aissatou.faye2@uadb.edu.sn   |`
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
-1. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
+3. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
-![Our team](https://lh3.googleusercontent.com/eZVQ327kpT9yhSpMo_xfQ_i2GANl6C7TL8ry7obdM9FW2g52t7bknx1u2c0iYWdPc62RTARyNzgaqEmRurwco91J7aIQp3sNRvq-rSXsL799r8GdKchzzWMRMbEunvPfIA2uoswuz0xsb735WJeOcsFMzIXFSaNMRXyutmjV-h7r0-wddujS7JKeRwrRys7am5g2uQffGczjBoAXiAIRGiUZwjuy6StNsNqDGNmkIh7gZSOxQA6zfrMyVIgXk7As_pbku91tB--DWy0BRSSW3BGByYyr7o5fFx5CKv5QrlejVlPmtg1DIkPSOjf_YM3snWDHaIVQOchWGUcUnc0NTt83_Qhr0aWprbLDgnKi4KzTKeE5IyEi8SdN2Gx_0lbsRoFpRvFPgr9qmVd4e8VnKH1NEXFMJOqfkO8wjvYyod-RBpgADz66FeP0cFRERMhQWaR2YBZfnXLhxIacqdPFHYVKXCDMTI36PkuuHugzYZDn8mWHDiB21jbiDyaY2kYR2MwZwbz_fe9yx4PlgjsAi_FTvq3sjtfISl3rjCV03-2Tr1HOUbuaNqcOdkymWdxOY4ZXwww994s8lwaHwWaDH6YiWlf-pCrobU3do6eE5tt3BYrDGnvsmNF_4OkRV3MHhMdZBwvAIoHmj37lfCTQFD2Hf_FrZH3SSLXOKQFZKAfgiN74Ihc3fA=w640-h826-no)
+![](![story_1578943420141](https://user-images.githubusercontent.com/48814220/72605531-4274b100-391d-11ea-91a9-b1053ce9490b.jpg))
 
 ***
 
