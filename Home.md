@@ -54,28 +54,28 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 
 ### **Sprint 1**
 
-    Sprint planning
-    Scrum
-    Sprint demo - video and apk (or equivalent)
-    Spring retrospective
+*     Sprint planning
+*     Scrum
+*     Sprint demo - video and apk (or equivalent)
+*     Spring retrospective
 
 ***
 
 ### **Sprint 2**
 
-    Sprint planning
-    Scrum
-    Sprint demo - video and apk (or equivalent)
-    Spring retrospective
+*     Sprint planning
+*     Scrum
+*     Sprint demo - video and apk (or equivalent)
+*     Spring retrospective
 
 ***
 
 ### **Sprint 3**
 
-    Sprint planning
-    Scrum
-    Sprint demo - video and apk (or equivalent)
-    Spring retrospective
+*     Sprint planning
+*     Scrum
+*     Sprint demo - video and apk (or equivalent)
+*     Spring retrospective
 
 ### **Final presentation**
 
