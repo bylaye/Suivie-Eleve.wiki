@@ -58,6 +58,8 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 ### **Sprint 1**
 
 *     Sprint planning
+*     Sprint goal : US2 (Tableau de bord enseignant), US5 (Créer une activité ==> enseignant), US12 (Page d’accueil 
+      parents), US13 (Voir activité à faire)
 *     Scrum
 *     Sprint demo - video and apk (or equivalent)
 *     Spring retrospective
