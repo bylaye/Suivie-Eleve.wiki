@@ -12,7 +12,7 @@
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 3. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
-![team](https://user-images.githubusercontent.com/48814220/72606008-1c034580-391e-11ea-9a93-6d86c1b06ddf.jpg)
+![Team](https://lh3.googleusercontent.com/4w_h5NlPYOxdMRmDpF1Mfju7wfUaTJWKhkwWY5wsKCmMmB3bh6qk432XbTUZ9brWuosSnE73YNbjPlt-MnLwJl6PEPWDOh-J43SdrY0mL9b1S_vdFt4EGUi4c0mQuwH2aa6afMBRAPlZEPeMq8NTXMi1vkFtVjxwz-KUMjFlWHGz9yGgmcJAQ0JS4RNr6JwFnRNEkMkf70yWUHTo5YnBzQ93P2OcyEbk8rjACMziX4-dfOSQoru7mI4Mz9ftwDxczKG_BRWJf3101EexY9kfZjHaRS6kFmdsnjXadC5o20u63Y21v-uufVUyTFX03bm67LTy-zB63Ma08qv7oREDA_AmQIzThejJ--M39xcCvZ_gZeuZ4dfKsrG2r5fPGtVe4VLyLa_GiYdGHUWKQ-t9RqHz2C6bJMsCWVVQhIFZZuiRjHjaXTADT9Kmwc3M1pLZeRHC41zGRTXmas8K4TW52UK8P7YoAOKvEkcJoHiaUUgZ-PXzUfctX3SKaYCoyIsnUzXHGbjlvtmI2QV8Lbrhl_DbhR6M5EUBTnCk-20OngCeb1efqS6nsH-RzkjiwQvH4M7aAEf-Kv28PUJsQSnXQHN565PdKFgI7edSr6oDW0GLa0qlhYWJtIgfxl7_zECU6YTjZhlOIJkBIYQ8HJHao15C8Aa7qNryRyxdpfZz_fWs45CRnDStIg=w681-h826-no)
 
 ***
 
