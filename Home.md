@@ -41,10 +41,10 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 ***
 
 ### **Calendar**
-*  Sprint1: 20 janvier au 27 janvier
-*  Sprint2: 27 janvier au 03 janvier
-*  Sprint3: 03 janvier au 10 janvier
-
+*  Sprint 1: 20 janvier au 27 janvier
+*  Sprint 2: 27 janvier au 03 janvier
+*  Sprint 3: 03 janvier au 10 janvier
+*  10 heures par personne par semaine 
 ***
 
 ### **Architecture & Design**
