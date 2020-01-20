@@ -66,7 +66,21 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 
 [video](http://)
 *     Spring retrospective
+US implantees :
 
+      Nombre de US implantées versus planifiées :
+
+      Quels sont les problèmes rencontres par l’équipe ?
+
+      Qu'est-ce que l’équipe fait bien ?
+
+      Qu'est-ce que l’équipe devrait améliorer ?
+
+      Qualité du Product Backlog
+
+      Burndown chart du sprint
+
+      Statistics de GitHub
 ***
 
 ### **Sprint 2**
