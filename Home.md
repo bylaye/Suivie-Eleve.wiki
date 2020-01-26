@@ -60,7 +60,7 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 *     Sprint planning
 *     Sprint goal : Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité ==> enseignant), US12 (Page d’accueil 
       parents), US13 (Voir activité à faire)
-*     Scrum : En igne sur Slack
+*     Scrum : En ligne sur Slack
 *     Sprint demo 
 [apk](http://)
 
