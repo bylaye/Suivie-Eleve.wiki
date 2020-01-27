@@ -93,9 +93,30 @@ Bien : reste à remplir les taches liées à chaque US qui doit être implément
 ### **Sprint 2**
 
 *     Sprint planning
-*     Scrum
-*     Sprint demo - video and apk (or equivalent)
-*     Spring retrospective
+*       Sprint goal : Revoir l'utilisation de la base de données firebase, US5 « suite »  (Créer une activité ==> enseignant), US3 (Faire l'appel quotidien ==> enseignant), US7 (Ajouter Observation ==> enseignant), US15 (Voir observation ==> parent), US6 (Ajouter un  évènement scolaire ==> enseignant)
+
+*     Scrum: En ligne sur Slack
+*     Sprint demo 
+  video 
+ apk 
+
+*     Spring retrospective:
+
+   US implantees  
+
+     Nombre de US implantées versus planifiées 
+
+     Quels sont les problèmes rencontres par l’équipe ?  
+
+     Qu'est-ce que l’équipe fait bien ?
+
+     Qu'est-ce que l’équipe devrait améliorer ?
+
+     Qualité du Product Backlog
+
+     Burndown chart du sprint
+
+     Statistics de GitHub
 
 ***
 
