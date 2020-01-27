@@ -64,7 +64,7 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 *     Sprint demo 
 [apk](https://drive.google.com/open?id=13jTzEXEFYwi41IHK1TBB05foiXZ4xjzy)
 
-[video](http://)
+[video](https://photos.app.goo.gl/sSbBq6W4iPm3zpGd7)
 *     Spring retrospective
 US implantees :
 
