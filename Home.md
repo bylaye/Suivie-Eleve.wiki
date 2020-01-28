@@ -2,7 +2,8 @@
 
 ***
 
-### App name:### **Suivi-Élève**
+### App name:### 
+**Suivi-Élève**
 
 ***
 
