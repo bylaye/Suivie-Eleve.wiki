@@ -2,8 +2,8 @@
 
 ***
 
-### App name:### 
-**Suivi-Élève**
+### App name:
+### **Suivi-Élève**
 
 ***
 
@@ -12,7 +12,7 @@
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 3. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
-![Team](https://lh3.googleusercontent.com/4w_h5NlPYOxdMRmDpF1Mfju7wfUaTJWKhkwWY5wsKCmMmB3bh6qk432XbTUZ9brWuosSnE73YNbjPlt-MnLwJl6PEPWDOh-J43SdrY0mL9b1S_vdFt4EGUi4c0mQuwH2aa6afMBRAPlZEPeMq8NTXMi1vkFtVjxwz-KUMjFlWHGz9yGgmcJAQ0JS4RNr6JwFnRNEkMkf70yWUHTo5YnBzQ93P2OcyEbk8rjACMziX4-dfOSQoru7mI4Mz9ftwDxczKG_BRWJf3101EexY9kfZjHaRS6kFmdsnjXadC5o20u63Y21v-uufVUyTFX03bm67LTy-zB63Ma08qv7oREDA_AmQIzThejJ--M39xcCvZ_gZeuZ4dfKsrG2r5fPGtVe4VLyLa_GiYdGHUWKQ-t9RqHz2C6bJMsCWVVQhIFZZuiRjHjaXTADT9Kmwc3M1pLZeRHC41zGRTXmas8K4TW52UK8P7YoAOKvEkcJoHiaUUgZ-PXzUfctX3SKaYCoyIsnUzXHGbjlvtmI2QV8Lbrhl_DbhR6M5EUBTnCk-20OngCeb1efqS6nsH-RzkjiwQvH4M7aAEf-Kv28PUJsQSnXQHN565PdKFgI7edSr6oDW0GLa0qlhYWJtIgfxl7_zECU6YTjZhlOIJkBIYQ8HJHao15C8Aa7qNryRyxdpfZz_fWs45CRnDStIg=w681-h826-no)
+![Team](https://lh3.googleusercontent.com/CZqZ5HIg5QYghFmMs591oI-TTpAYCEXmS920bkVQyT9v-64mIbTKbXgrV3CsARqOiqRaEfiiJUcsOa8ekO0QQMtXibp0-okRySXz6xc0zpfi1PxnIDsyjQ6QLRYe3AOZcgFrp-kHwe0Sp-WVntXeia4oNxKGQmY64rVb2g71Du28cY6NLV82yeyje92kVDYoKtcqdOb-6Z8kU5jW0zqRAC__3EW5AA8SrCTQqlFQMasWgrA0yA_9BzGmVdUsV1KCxiqIEyM54TLSVvRzRqB8x27DvxNolS7JMg8T_5YO23K1Jvi3JKr6sAGZpkkBfIrUb6T1zKwDfDPpBNXWmSNXNz3q0_3DRgSAI4oKEiSEwhzPL8ERVV_k8iRi21D314zsz78Pij4kd9MEI0bSD4DBDSa0PXZaLSBP5nOjvLcItCtQUYoWOQEY_HwGvnAFJfHqlElvrPnZt9a3fwRpOG07SKLB9HzL4QGBr1nEmHn-gz33Wj3aXw1Xg0LOHds11WL5xMR_tKXoZaneRNWAnPQhPfiNxLk_nLOAm-V9sb7L_ZweZMi-pwZZTRZRzQcFWHPtWpo1s7cT2K2OsFSiIUE4ukpMoamlpVx5yfe8AhGon4hnhjA91gmw4cJEXbQ3NRWQLRtJSLLl9iZquhOC4x4eysn9H7cvsq9BhVRkHYoaUIxK8vUrSQEwXQ=w1131-h826-no)
 
 ***
 
