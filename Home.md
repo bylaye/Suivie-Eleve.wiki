@@ -2,7 +2,7 @@
 
 ***
 
-### App name: ## **Suivi-Élève**
+### App name:### **Suivi-Élève**
 
 ***
 
@@ -16,15 +16,11 @@
 ***
 
 ### **App description**
-**Suivi-Élève** est une application novatrice visant à accroître et à faciliter l'implication des parents dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire.
-En effet L’environnement scolaire constitue la seconde famille de l'enfant, donc son éducation doit être assurer aussi bien par son instituteur que ses parents car la réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices.  Hélas l'interaction entre eux est devenue presque inexistante conduisant ainsi pour la plupart de ces enfants à leur échec scolaire.
-Ainsi notre Application est un point de contact entre les deux responsables (tuteur et instituteur) de l’éducation de l'enfant :
+**Suivi-Élève** est une application novatrice visant à accroître et à faciliter l'implication des parents (au sens large) dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire. En effet, l’environnement scolaire constitue la seconde famille de l'enfant. L'éducation doit être assurer aussi bien par le personnel enseignant que les parents. La réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices. Hélas, cette interaction est aujourd'hui presque inexistante, entrainant de nombreux cas d'échec scolaire.
 
- •	L’instituteur aura une vue de l'ensemble de ses élèves et ainsi pourra informer chaque parent sur le comportement de son enfant,ses absences, ses exercices à préparer, ses éventuelles convocations, etc…
+• Les parents seront informés des activités et difficultés de leurs enfants, et, ainsi, pourront réagir.
 
- •	Le tuteur sera informé sur l’évolution de son enfant et ainsi pourra veiller sur son apprentissage, à la maison ou à l’école, pour ainsi assurer son avenir.
-
-
+• Les instituteurs pourront informer les parents des comportements, absences etc. de leurs enfants, envoyer les exercices à préparer, convoquer les parents etc.
 ***
 
 ### **Idea Proposal** 
@@ -48,10 +44,6 @@ Ainsi notre Application est un point de contact entre les deux responsables (tut
 
 ### **Architecture & Design**
 [Architecture & Design](https://github.com/abdlynng/team-ama/wiki/Architecture-&-Design)
-***
-
-### **Content**
-
 ***
 
 ### **Sprint 1**
