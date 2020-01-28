@@ -49,15 +49,14 @@
 
 ### **Sprint 1**
 
-*     Sprint planning
-*     Sprint goal : Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité ==> enseignant), US12 (Page d’accueil 
-      parents), US13 (Voir activité à faire)
-*     Scrum : En ligne sur Slack
-*     Sprint demo 
-[apk](https://drive.google.com/open?id=13jTzEXEFYwi41IHK1TBB05foiXZ4xjzy)
+* **Sprint planning**
+* **Sprint goal : Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité ==> enseignant), US12 (Page d’accueil parents), US13 (Voir activité à faire)**
+* **Scrum : En ligne sur Slack**
+* **Sprint demo :**
+  * [apk](https://drive.google.com/open?id=13jTzEXEFYwi41IHK1TBB05foiXZ4xjzy)
 
-[video](https://photos.app.goo.gl/sSbBq6W4iPm3zpGd7)
-*     Spring retrospective
+  * [video](https://photos.app.goo.gl/sSbBq6W4iPm3zpGd7)
+* **Spring retrospective :**
 US implantees : 
  3 US ont été implémentés
 
