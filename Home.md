@@ -2,12 +2,12 @@
 
 ***
 
-### App name:
+## **App name:**
 ### **Suivi-Élève**
 
 ***
 
-### **Team**
+## **Team**
 1. `|  Aïssatou Faye    | aissatou.faye2@uadb.edu.sn   |`
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 3. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
@@ -16,7 +16,7 @@
 
 ***
 
-### **App description**
+## **App description**
 **Suivi-Élève** est une application novatrice visant à accroître et à faciliter l'implication des parents (au sens large) dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire. En effet, l’environnement scolaire constitue la seconde famille de l'enfant. L'éducation doit être assurer aussi bien par le personnel enseignant que les parents. La réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices. Hélas, cette interaction est aujourd'hui presque inexistante, entrainant de nombreux cas d'échec scolaire.
 
 • Les parents seront informés des activités et difficultés de leurs enfants, et, ainsi, pourront réagir.
@@ -24,30 +24,30 @@
 • Les instituteurs pourront informer les parents des comportements, absences etc. de leurs enfants, envoyer les exercices à préparer, convoquer les parents etc.
 ***
 
-### **Idea Proposal** 
+## **Idea Proposal** 
 
 * **[Suivi-Elève idea proposal](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit?usp=sharing)**
 
 ***
 
-### **Product Backlog**
+## **Product Backlog**
 * **[Suivi-Elève Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?usp=sharing)**
 
 
 ***
 
-### **Calendar**
+## **Calendar**
 *  Sprint 1: 20 janvier au 27 janvier
 *  Sprint 2: 27 janvier au 03 janvier
 *  Sprint 3: 03 janvier au 10 janvier
 *  10 heures par personne par semaine 
 ***
 
-### **Architecture & Design**
+## **Architecture & Design**
 [Architecture & Design](https://github.com/abdlynng/team-ama/wiki/Architecture-&-Design)
 ***
 
-### **Sprint 1**
+## **Sprint 1**
 
 * **Sprint planning**
 * **Sprint goal : Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité ==> enseignant), US12 (Page d’accueil parents), US13 (Voir activité à faire)**
@@ -81,7 +81,7 @@ Bien : reste à remplir les taches liées à chaque US qui doit être implément
       Statistics de GitHub
 ***
 
-### **Sprint 2**
+## **Sprint 2**
 
 *     Sprint planning
 *       Sprint goal : Revoir l'utilisation de la base de données firebase, US5 « suite » (Créer une activité ==> enseignant),
