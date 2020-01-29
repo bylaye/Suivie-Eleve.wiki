@@ -60,11 +60,7 @@
 
     * [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/retrospective)
 
- * **Burndown chart du sprint  :**
-
- * **Statistics de GitHub :**
-
-    * [Statistique](https://github.com/abdlynng/Suivie-Eleve/wiki/Statistics-de-GitHub)
+ 
 
 ***
 
