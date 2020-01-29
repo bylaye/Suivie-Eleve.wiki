@@ -1,1 +1,1 @@
-(![statistique](https://user-images.githubusercontent.com/58257368/73360902-c58df380-429b-11ea-9f5c-f48330e4173a.PNG))
+![statistique](https://user-images.githubusercontent.com/58257368/73360902-c58df380-429b-11ea-9f5c-f48330e4173a.PNG)
