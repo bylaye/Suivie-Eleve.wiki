@@ -85,8 +85,7 @@ Bien : reste à remplir les taches liées à chaque US qui doit être implément
 
 *     Sprint planning
 *       Sprint goal : Revoir l'utilisation de la base de données firebase, US5 « suite » (Créer une activité ==> enseignant),
-        US3 (Faire l'appel quotidien ==> enseignant), US4 (Relever absence ==> enseignant) ; US7 (Ajouter Observation ==> 
-        enseignant), US15 (Voir observation ==> parent), US6 (Ajouter un  évènement scolaire ==> enseignant)
+        US6 (Ajouter un  évènement scolaire ==> enseignant), US14(Voir evenement scolaire)
 
 *     Scrum: En ligne sur Slack
 *     Sprint demo 
