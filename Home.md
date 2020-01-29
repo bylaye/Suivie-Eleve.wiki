@@ -57,6 +57,9 @@
 
   * [video](https://photos.app.goo.gl/sSbBq6W4iPm3zpGd7)
 * **Spring retrospective :**
+
+    [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/retrospective)
+
 US implantees : 
  3 US ont été implémentés
 
@@ -75,6 +78,8 @@ L’équipe devrait améliorer les  connaissances qu’ils ont  sur la base de d
 
       Qualité du Product Backlog:
 Bien : reste à remplir les taches liées à chaque US qui doit être implémenté
+
+
 
       Burndown chart du sprint
 
