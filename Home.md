@@ -64,7 +64,7 @@
 
  * **Statistics de GitHub :**
 
-* 
+    * [Statistique](https://github.com/abdlynng/Suivie-Eleve/wiki/Statistics-de-GitHub)
 
 ***
 
