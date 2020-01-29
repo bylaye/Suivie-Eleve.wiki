@@ -62,7 +62,10 @@
 
       Burndown chart du sprint
 
-      Statistics de GitHub
+ * **Statistics de GitHub :**
+
+* 
+
 ***
 
 ## **Sprint 2**
