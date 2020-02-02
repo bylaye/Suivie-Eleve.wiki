@@ -12,7 +12,7 @@
 2. `|   Magatte Fall    |    maguette357@gmail.com     |`
 3. `|  Abdoulaye Niang  | abdoulayeniang2010@gmail.com |`
 
-
+![Groupe](https://user-images.githubusercontent.com/58257368/73613699-209f4d80-45f0-11ea-94d8-075b09777063.jpg)
 
 ***
 
