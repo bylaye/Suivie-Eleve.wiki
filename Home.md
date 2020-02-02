@@ -67,7 +67,7 @@
 ## **Sprint 2**
 
 *     Sprint planning
-*       Sprint goal : Relier la base de données firebase à l'application, US5 « suite » (Créer une activité ==> enseignant),
+*       Sprint goal : Relier la base de données firebase à l'application, US5 « suite » (Créer une activité ==> enseignant), US13 (Voir activité à faire)
         US6 (Ajouter un  évènement scolaire ==> enseignant), US14(Voir evenement scolaire)
 
 *     Scrum: En ligne sur Slack
