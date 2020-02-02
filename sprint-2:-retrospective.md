@@ -1,8 +1,9 @@
-US implantees  
+US implantees : 
 
-     Nombre de US implantées versus planifiées 
+     Nombre de US implantées versus planifiées: 1/3
 
-     Quels sont les problèmes rencontres par l’équipe ?  
+     Quels sont les problèmes rencontres par l’équipe ? : 
+
 
      Qu'est-ce que l’équipe fait bien ?
 
