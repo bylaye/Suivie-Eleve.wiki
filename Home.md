@@ -39,7 +39,7 @@
 ## **Calendar**
 *  Sprint 1: 20 janvier au 27 janvier
 *  Sprint 2: 27 janvier au 03 janvier
-*  Sprint 3: 03 janvier au 10 janvier
+*  Sprint 3: 03 janvier au 10 février
 *  10 heures par personne par semaine 
 ***
 
