@@ -71,8 +71,8 @@
 
 * **Scrum :** En ligne sur Slack
 * **Sprint demo :**
-  * video
-  * [apk](https://drive.google.com/open?id=1un0yDj76xiaJqi65f5YCKAeJ_kAsTlxz)
+  * [Video](https://drive.google.com/open?id=1D7qZq9GyTXCuFVlL1R6zdOi4Q9z1RCTO)
+  * [Apk](https://drive.google.com/open?id=1un0yDj76xiaJqi65f5YCKAeJ_kAsTlxz)
 
 * **Spring retrospective :**
 
