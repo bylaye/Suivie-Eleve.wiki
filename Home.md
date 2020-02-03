@@ -66,17 +66,16 @@
 
 ## **Sprint 2**
 
-*     Sprint planning
-*       Sprint goal : Relier la base de données firebase à l'application, US5 « suite » (Créer une activité ==> enseignant), US13 (Voir activité à faire)
-        US6 (Ajouter un  évènement scolaire ==> enseignant), US14(Voir evenement scolaire)
+* **Sprint planning**
+* **Sprint goal : Relier la base de données firebase à l'application, US5 « suite » (Créer une activité ==> enseignant), US13 (Voir activité à faire), US6 (Ajouter un  évènement scolaire ==> enseignant), US14(Voir evenement scolaire)**
 
-*     Scrum: En ligne sur Slack
-*     Sprint demo 
-  video
+* **Scrum: En ligne sur Slack**
+* **Sprint demo :**
+  *video
  
-  apk 
+  *apk 
 
-*     Spring retrospective:
+* **Spring retrospective :**
 
    * [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/sprint-2:-retrospective)
 
