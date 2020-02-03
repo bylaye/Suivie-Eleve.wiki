@@ -27,6 +27,8 @@
   * En évolution => [Sprint2_Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?ts=5df385d3#gid=608041172)
 
 
+***
+
 
 * **Burndown chart du sprint :**
   * [Burndown chart](https://github.com/abdlynng/Suivie-Eleve/graphs/contributors)
