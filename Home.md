@@ -76,7 +76,7 @@
 
 * **Spring retrospective :**
 
-   * [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/sprint-2:-Retrospective)
+   * [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/Sprint-2-R%C3%A9trospective)
 
 
 ***
