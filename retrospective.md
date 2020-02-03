@@ -4,7 +4,7 @@ Spring retrospective :
 * US implantées :  US2 et US12 ont été implementées totalement/
 US5 et US13 en cours
 * Nombre d'Us implantés versus planifier : 2/4
- Quels sont les problèmes rencontrés par l’équipe ? : 
+*  Quels sont les problèmes rencontrés par l’équipe ? : 
     Affichage d’erreur lors de la récupération de l’application causée par l’inclusion de fichier de configuration de la machine qui a fait la mise à jour la plus récente de l’Apk.
 Problème pour faire une mise à jour du projet après modification ya toujours des conflits même après le git pull donc a été obligé de prendre une machine de l’un des membres du groupe inclure les modifications et faire la mise à jour à partir de là-bas en attendant que le problème se règle.
 * Qu'est-ce que l’équipe fait bien ?: 
