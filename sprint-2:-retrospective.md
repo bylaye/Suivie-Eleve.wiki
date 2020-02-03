@@ -4,7 +4,9 @@
 
 *    Qu'est-ce que l’équipe fait bien ? : La communication, l'entre aide et aussi l'adaptation aux problèmes qui surviennent au cours du temps
 *    Qu'est-ce que l’équipe devrait améliorer ?
-*   Qualité du Product Backlog
+*   Qualité du Product Backlog : Bien
+
+[Sprint2_Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?ts=5df385d3#gid=608041172)
 
 *   Burndown chart du sprint
 
