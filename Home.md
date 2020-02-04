@@ -50,7 +50,7 @@
 ## **Sprint 1**
 
 * **Sprint planning**
-* **Sprint goal :** Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité => enseignant), US12 (Page d’accueil parents), US13 (Voir activité à faire => Parent)
+* **Sprint goal :** Revoir Android, US2 (Tableau de bord enseignant), US5 (Créer une activité => enseignant), US11 (Page d’accueil parents), US12 (Voir activité à faire => Parent)
 * **Scrum :** En ligne sur Slack
 * **Sprint demo :**
   * [Apk](https://drive.google.com/open?id=13jTzEXEFYwi41IHK1TBB05foiXZ4xjzy)
@@ -67,7 +67,7 @@
 ## **Sprint 2**
 
 * **Sprint planning**
-* **Sprint goal :** Relier la base de données firebase à l'application, US5 « suite » (Créer une activité => enseignant), US13 « suite » (Voir activité à faire => Parent), US6 (Ajouter un  événement scolaire => enseignant), US14(Voir événement scolaire => Parent)
+* **Sprint goal :** Relier la base de données firebase à l'application, US5 « suite » (Créer une activité => enseignant), US12 « suite » (Voir activité à faire => Parent), US6 (Ajouter un  événement scolaire => enseignant), US13(Voir événement scolaire => Parent)
 
 * **Scrum :** En ligne sur Slack
 * **Sprint demo :**
