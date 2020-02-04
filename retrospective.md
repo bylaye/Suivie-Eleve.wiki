@@ -2,8 +2,8 @@ Spring retrospective :
 
 
 *  **US implantées  :**    
-   * US2 et US12 ont été implementées totalement
-   * US5 et US13 en cours 
+   * US2 et US11 ont été implementées totalement
+   * US5 et US12 en cours 
 *** 
 
 *  **Nombre d'Us implantés versus planifier :** 2/4
