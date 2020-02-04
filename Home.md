@@ -87,7 +87,9 @@
 * **Sprint goal :** US13 « suite » (Voir événement scolaire => Parent), US1 (Connexion enseignant ), US3(Faire l'appel quotidien), US4(Relever absence), US7(Ajouter Observation), US8(Profil), US10(Connexion parents), US14(Voir observation), US16(Profil parent) 
 * **Scrum** 
 * **Sprint demo** 
-*  video and apk (or equivalent)
+   * Video
+  * Apk
+
 *  **Spring retrospective**
 
 ### **Final presentation**
