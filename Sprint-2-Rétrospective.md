@@ -1,5 +1,5 @@
 * **US implantées :** 
-  * **US5** et **US13** sont terminées maintenant et nous avons réalisé maintenant le link entre l'application et la base de donnée
+  * **US5** et **US12** sont terminées maintenant et nous avons réalisé maintenant le link entre l'application et la base de donnée
   * **US6**
 
 ***
