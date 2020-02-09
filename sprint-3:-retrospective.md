@@ -8,8 +8,7 @@
 ***
 
 * **Quels sont les problèmes rencontres par l’équipe ? :** 
-  * Pour le sprint 2 le principal problème rencontré par l'équipe était relatif à la liaison entre la realtime firebase databases d et l'application ce qui nous a pris du temps et cause pour laquelle nous avons accusé du retard nous nous empêchant par la suite de terminer le US restant(voir événement) 
-
+  * Pour le sprint 3 les problèmes rencontré par l'équipe étaient principalement relatif à firebase : la non-cohérence de la base vis-à-vis de certaines fonctionnalités, la non-compréhension de certaine classe, la récupération de données bien précise. En somme la non maitrise exact de firebase était notre principal problème.
 ***
 
 * **Qu'est-ce que l’équipe fait bien ? :** 
@@ -23,7 +22,7 @@
 ***
 
 * **Qualité du Product Backlog :**
-  * En évolution => [Sprint2_Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?ts=5df385d3#gid=608041172)
+  * En évolution => [Sprint3-Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?ts=5df385d3#gid=1069725785)
 
 
 ***
