@@ -8,7 +8,7 @@
 ***
 
 * **Quels sont les problèmes rencontres par l’équipe ? :** 
-  * Pour le sprint 3 les problèmes rencontré par l'équipe étaient principalement relatif à firebase : la non-cohérence de la base vis-à-vis de certaines fonctionnalités, la non-compréhension de certaine classe, la récupération de données bien précise. En somme la non maitrise exact de firebase était notre principal problème.
+  * Pour le sprint 3 les problèmes rencontrés par l'équipe étaient principalement relatif à firebase : la non-cohérence de la base vis-à-vis de certaines fonctionnalités, la non-compréhension de certaine classe, la récupération de données bien précise. En somme la non maitrise exact de firebase était notre principal problème.
 ***
 
 * **Qu'est-ce que l’équipe fait bien ? :** 
