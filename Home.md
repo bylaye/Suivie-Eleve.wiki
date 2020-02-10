@@ -3,7 +3,7 @@
 ***
 
 ## **App name:**
-### **Suivi-Élève**
+### **Djanggal**
 
 ***
 
@@ -88,7 +88,7 @@
 * **Scrum** 
 * **Sprint demo** 
   * [Video](https://photos.app.goo.gl/p6TbmkKAynbtAv1G7)
-  * [Apk](https://drive.google.com/open?id=1PFhil0eI7S45u-a9FIxavcSwMmAKxCA0)
+  * [Apk](https://drive.google.com/open?id=1gxu54lhPwai4YqELEZ90BltKTvxOI4sc)
 
 *  **Spring retrospective**
    * [retrospective](https://github.com/abdlynng/Suivie-Eleve/wiki/sprint-3:-retrospective)
