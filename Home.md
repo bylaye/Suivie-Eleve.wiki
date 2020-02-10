@@ -17,7 +17,7 @@
 ***
 
 ## **App description**
-**Suivi-Élève** est une application novatrice visant à accroître et à faciliter l'implication des parents (au sens large) dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire. En effet, l’environnement scolaire constitue la seconde famille de l'enfant. L'éducation doit être assurer aussi bien par le personnel enseignant que les parents. La réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices. Hélas, cette interaction est aujourd'hui presque inexistante, entrainant de nombreux cas d'échec scolaire.
+**Djanggal** est une application novatrice visant à accroître et à faciliter l'implication des parents (au sens large) dans l'éducation scolaire de leur(s) enfant(s) à l'école élémentaire. En effet, l’environnement scolaire constitue la seconde famille de l'enfant. L'éducation doit être assurer aussi bien par le personnel enseignant que les parents. La réussite scolaire de l'enfant exige la synchronisation régulière entre ces deux entités éducatrices. Hélas, cette interaction est aujourd'hui presque inexistante, entrainant de nombreux cas d'échec scolaire.
 
 • Les parents seront informés des activités et difficultés de leurs enfants, et, ainsi, pourront réagir.
 
@@ -26,12 +26,12 @@
 
 ## **Idea Proposal** 
 
-* **[Suivi-Elève idea proposal](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit?usp=sharing)**
+* **[Djanggal idea proposal](https://docs.google.com/document/d/1nYpX5_aUQG8E2xxbjXtZ4X1d8EF-poNf8eHJtFiNgVU/edit?usp=sharing)**
 
 ***
 
 ## **Product Backlog**
-* **[Suivi-Elève Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?usp=sharing)**
+* **[Djanggal Backlog](https://docs.google.com/spreadsheets/d/1twH7-zW2ZiIHi5f5tGiRcicyos2tApWhRU6uDlkFFjs/edit?usp=sharing)**
 
 
 ***
