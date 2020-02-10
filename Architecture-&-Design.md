@@ -10,7 +10,7 @@
 ***
 ### **Architecture** 
 
-* **[Suivi-Elève Architecture](https://docs.google.com/document/d/1YKkmpixbvZ4zgOrssyvvVDm2kZnAip_jE-x0PCHo4iw/edit?usp=sharing)**
+* **[Djanggal Architecture](https://docs.google.com/document/d/1YKkmpixbvZ4zgOrssyvvVDm2kZnAip_jE-x0PCHo4iw/edit?usp=sharing)**
 
 ***
 
