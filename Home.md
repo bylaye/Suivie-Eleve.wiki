@@ -84,7 +84,7 @@
 ### **Sprint 3**
 
 * **Sprint planning** 
-* **Sprint goal :** US13 « suite » (Voir événement scolaire => Parent), US1 (Connexion enseignant ), US3(Faire l'appel quotidien), US4(Relever absence), US7(Ajouter Observation), US8(Profil), US10(Connexion parents), US14(Voir observation), US16(Profil parent), US20(voir photo) 
+* **Sprint goal :** US13 « suite » (Voir événement scolaire => Parent), US1 (Connexion enseignant ), US3(Faire l'appel quotidien), US4(Relever absence), US7(Ajouter Observation), US8(Profil), US10(Connexion parents), US14(Voir observation), US16(Profil parent), US20(voir photo),US9, ,US8, ,US19, ,US20, US21
 * **Scrum** 
 * **Sprint demo** 
   * [Video](https://photos.app.goo.gl/p6TbmkKAynbtAv1G7)
