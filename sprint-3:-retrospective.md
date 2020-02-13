@@ -1,9 +1,10 @@
 * **US implantées :** 
-  * **US13** , **US1** , **US3** **US14** **US7** **US8** , **US9**, **US10**, **US14**, **US16** , **US18**, **US19**, **US120** et **US21** sont terminées maintenant 
+  * **US13** , **US1** , **US3** **US14** **US7** **US8** ,  **US10**, **US14**, **US16** , **US19**, **US120** et **US21** sont terminées maintenant 
+* **US9** et **US18** reste 
 
 ***
 
-* **Nombre de US implantées versus planifiées :** 14/14
+* **Nombre de US implantées versus planifiées :** 12/14
 
 ***
 
