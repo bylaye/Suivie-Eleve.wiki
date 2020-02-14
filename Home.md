@@ -95,6 +95,10 @@
 
 ### **Final presentation**
 
+* [Video](https://photos.app.goo.gl/FfcjE66wN75G1Hrz9)
+
+* [Apk](https://drive.google.com/open?id=1D3VSrEiAmkokmCJdWLjbouES7Wsi7myx)
+
 ***
 
 ### **Poster**
