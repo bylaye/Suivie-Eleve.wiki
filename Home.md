@@ -106,5 +106,9 @@
 ***
 
 ### **Tools**
-
+* Android Studio
+* GitHub
+* Git
+* Power AMC
+* Axure
 ***
